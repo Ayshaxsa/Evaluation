@@ -1,0 +1,92 @@
+nav{
+    padding: 2px;
+}
+ #nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+ }
+ #nav-box{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5em;
+ }
+ #nav-box>div{
+   color: rgb(42, 42, 196);
+ }
+ #domino{
+    color: rgb(42, 42, 196);
+ }
+ #down-btn{
+    color: white;
+    background-color: red;
+    padding: 15px;
+    border: red;
+ }
+ .pizza-img{
+    height: 100px;
+    width: 100px;
+ }
+.order-div{
+    background-color: red;
+    height: 300px;
+    width: 300px;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    color: white;
+ }
+ .txt{
+   padding: 0 0 0 50px;
+ }
+.viw-btn{
+    background-color: white;
+    color: red;
+    border: white;
+}
+.cards{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+.mid-cards{
+   height: 250px;
+   width: 250px;
+   align-items: center;
+   text-align: center;
+   /* background-color: rgb(86, 76, 76); */
+   padding: 20px;
+   box-shadow: black;
+}
+.mid-img{
+   height: 80px;
+   width: 40px;
+}
+.mid-txt{
+   color: red;
+}
+.exp-cards{
+   display: flex;
+   justify-content: space-evenly;
+}
+
+#btm-img{
+   height: 200px;
+   width: 200xp;
+}
+#bottom{
+   display: flex;
+   justify-content: space-evenly;
+   padding: 20px;
+   background-color: rgb(229, 226, 226);
+}
+@media(max-width: 600px){
+   #bottom{
+   display: flex;
+   flex-direction: column;
+   padding: 20px;
+}
+}
+.app-img{
+   height: 60px;
+}
